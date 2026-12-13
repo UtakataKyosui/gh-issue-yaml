@@ -1,0 +1,159 @@
+{
+  "skills": {
+    "add-handler": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "2dc510524329da7594316f4d1cc1176e2edb2e33073c2f131c89fafbf620d2d0",
+      "skillPath": ".claude/skills/add-handler/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "add-module": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "3a1d84b46ad11c888621b58e14144ff653b57bedfde6c26ed9f75302121dc3be",
+      "skillPath": ".claude/skills/add-module/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "claim-check": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "5322378328e245b7ad60c9079f4b6110719a4738446f3fcd90addf95e21ac2e5",
+      "skillPath": ".claude/skills/claim-check/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "clean-room-rebuild": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "d6221accaddc3d60ca46cd0fb52fcd9abafce7f37417515f855a5f250aa73328",
+      "skillPath": ".claude/skills/clean-room-rebuild/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "corpus-retrieval": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "161caa00625b6e6823969da75f2700ed5262be08717512e594ef3ece99211bb0",
+      "skillPath": ".claude/skills/corpus-retrieval/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "depguard-guard": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "699303e231990a37962e6a52a32e3136ff666b2d4bff828424764bc0fad3f805",
+      "skillPath": ".claude/skills/depguard-guard/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "diagnosing-bugs": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "881562cb9158a1f2c951d9eeb37fb1817c4c9b87ad70ed81194c9cbdc28dc486",
+      "skillPath": ".claude/skills/diagnosing-bugs/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "domain-modeling": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "ef82803a03e0fa911fc2e5d5a897f22d55e47743d4607c0ecc0bac0427a39e3c",
+      "skillPath": ".claude/skills/domain-modeling/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "go-best-practices": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "7ad40ea2ca1bafcabe4cb84aaee1f5fc9fb791c50b25cf03b93a15893c25e610",
+      "skillPath": "skills/go-best-practices/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "go-port": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "e625e6a3f229d24d1eceb13f6b8f157736a747ff48878c7dd8c866b83098219e",
+      "skillPath": "skills/go-port/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "go-review": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "78b3ee1775900815a6f0abc421c220a4345fb025209577fe9251677c53b67805",
+      "skillPath": "skills/go-review/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "graphify": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "69dc02139e93f9f164835dfcfbd622095307884f948fcd6a42eca7d9ea27f25c",
+      "skillPath": ".claude/skills/graphify/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "fd7690df9ff146ab7a386b550c58a1ef1e05a38ea20e03dda27cedf05cb92d32",
+      "skillPath": ".claude/skills/grilling/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "learn": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "a5e3be7c19247122c88a0e4c9b2b5a6b456c2acccda60da14f7715eac0f6dbf8",
+      "skillPath": ".claude/skills/learn/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "ownership-author": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "5308a76dc978b4b0b14dc2ed426f87c03b76b3b70c9df94cc65699a9185353a9",
+      "skillPath": ".claude/skills/ownership-author/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "plan": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "e86960c3d1632f65f5c0c1cbeca3e87c7b14b29c9b0f12ec3b6ea3509f63f1c4",
+      "skillPath": ".claude/skills/plan/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "release-prep": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "31f26c7d48a63508091da742cdcf8f4d983baab9c57de225936c60df43656864",
+      "skillPath": ".claude/skills/release-prep/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "research": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "a1e68cdbd4c87a71e4f30ddcb0a8596edeb4cb4ab6aa39df3b321568581e5913",
+      "skillPath": ".claude/skills/research/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "review": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "20aff463223a564dfdcd12c5aa3e6cb9f92a144e1b3ec3be24163f1f8b8a937f",
+      "skillPath": ".claude/skills/review/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "spec": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "9e43d60b1553736e9cad74ed1d389b8acb6464f34a4ca3bd7380b7db008c17fb",
+      "skillPath": ".claude/skills/spec/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "tdd": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "c6ae83d01555d173a3fae59f601536ada59f69d0a447fbee8f205c505ae56bd2",
+      "skillPath": ".claude/skills/tdd/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    },
+    "verified-status": {
+      "commit": "85f0ede9e234dbc94e98dedc34b4d694cb78384e",
+      "computedHash": "82060e3c809ec2fa3b2d94d5ac1e9ceb5bd0dd0b4615bd7ca58eb1cd3141276d",
+      "skillPath": ".claude/skills/verified-status/SKILL.md",
+      "source": "Facta-Dev/beautiful-go",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
